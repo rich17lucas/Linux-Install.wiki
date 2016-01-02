@@ -7,7 +7,7 @@ sudo apt-get install libnss-winbind
 sudo vim /etc/nsswitch and append 'wins' after 'files'
 ```
 
-1. Add `Client Max Protocol = SMB2` to the [Global] section of your smb.conf -- note that the `max protocol = SMB2` only affects the server, not the client, so it needs the specific option "Client Max Protocol". (`sudo gedit /etc/samba/smb.conf`)
+1. Add `Client Max Protocol = SMB2` to the [Global] section of your smb.conf -- note that the `max protocol = SMB2` only affects the server, not the client, so it needs the specific option "Client Max Protocol". (`sudo gedit /etc/samba/smb.conf`)  << _not sure if this is required_
 
 2. Restart your smbd and nmbd (`sudo service nmbd restart` -- same command for smbd)  << _not sure if this is required._
 

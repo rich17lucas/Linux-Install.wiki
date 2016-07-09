@@ -5,7 +5,7 @@ This works on a mixed Windows 7/10 and Linux network
 
 Install a couple of libraries
 ```
-sudo apt-get install windbind
+sudo apt-get install winbind
 sudo apt-get install libnss-winbind
 ```
 1. Edit `/etc/samba/smb.conf` & update these entries:

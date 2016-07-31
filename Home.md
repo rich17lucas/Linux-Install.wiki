@@ -1,4 +1,4 @@
-Welcome to the Linux-Install wiki!
+
 
 ### To be able to ping Windows by Name:
 This works on a mixed Windows 7/10 and Linux network

@@ -32,5 +32,5 @@ Install 'Secure shell client and server (metapackage)' from the Software Center
 ### BASH Shell Prompt (PS1)
 Edit ```~/.bashrc``` and ensure that the shell prompt is set to:
 ```
-PS1="\[\e]0;\u@\h: \w\a\]\e[01m\e[33m\t \e[91m\u@\h:\w\e[32m\n$"
+PS1="\[\e]0;\u@\h: \w\a\]\e[01m\e[33m\t \e[91m\u@\h:\w\e[32m\n$ "
 ```

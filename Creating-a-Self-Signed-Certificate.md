@@ -26,7 +26,7 @@ These instructions create a PKSC12 certificate
 `openssl pkcs12 -inkey jirakey.pem -in jiracert.pem -export -out jiracert.p12 -name jira`
 
 Enter (and record) the password requested
-_Note the `-name jira`. This is the certificate alias that is set in Tomcat server.xml along with the password so that it can find and read the certificate_
+_Note the `-name jira`. This is the `aliasKey` that is set in Tomcat server.xml along with the password so that it can find and read the certificate_
 
 ### Example Tomcat `Connector` configuration
     <Connector port="8443" protocol="org.apache.coyote.http11.Http11NioProtocol"
